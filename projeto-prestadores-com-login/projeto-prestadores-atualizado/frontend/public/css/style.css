@@ -77,9 +77,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+
 }
 
 html {
+  background-color: #FFF;
   scroll-behavior: smooth;
 }
 
@@ -143,14 +145,13 @@ ul, ol {
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1000;
+  z-index: 10;
   background: var(--branco);
   padding: 20px 0;
   border-bottom: 1px solid var(--borda-clara);
 }
 
 .header-container {
-  max-width: 1440px;
   margin: 0 auto;
   padding: 0 120px;
   display: flex;

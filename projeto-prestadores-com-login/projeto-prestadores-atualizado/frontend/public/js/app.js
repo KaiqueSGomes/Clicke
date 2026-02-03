@@ -7,6 +7,8 @@ const app = {
   /**
    * Inicializar aplicação
    */
+
+
   init: () => {
     console.log('Inicializando aplicação...');
     

@@ -4,15 +4,8 @@ const servicos = {
     
     // Resetar background para branco
     document.body.classList.add('servicos-page');
-    document.body.style.overflow = 'auto';
-    document.body.style.width = '100%';
-    document.body.style.margin = '0';
-    document.body.style.padding = '0';
-    
     mainContent.style.backgroundColor = '#FFFFFF';
     mainContent.style.backgroundImage = 'none';
-    mainContent.style.width = '100%';
-    mainContent.style.overflow = 'visible';
     
     // Dados mocados
     const empresasMocadas = {
@@ -243,7 +236,9 @@ const servicos = {
       renderizarCards(empresas, 'companiesCarousel2-servicos');
       renderizarCards(empresas, 'companiesCarousel3-servicos');
     };
-
+    
+    mainContent.style.width = '100%';
+    mainContent.style.boxSizing = 'border-box';
     mainContent.innerHTML = `
       <!-- Categories Section -->
       <section class="categories-section-servicos">
