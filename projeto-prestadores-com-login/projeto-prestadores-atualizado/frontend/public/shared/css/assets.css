@@ -1,0 +1,77 @@
+/* ============================================
+   HALSE - Assets CSS (Figma)
+   Ícones e elementos gráficos em SVG
+   ============================================ */
+
+.asset-animated-images {
+  display: inline-block;
+  width: 113px;
+  height: 113px;
+  background: url("data:image/svg+xml,%3csvg width='113' height='113' viewBox='0 0 113 113' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3cpath d='M56.1923 65.3031L90.2769 42.589L56.1923 19.8749V65.3031ZM60.1688 96.535H91.9812C91.3184 98.9957 90.1822 100.983 88.5727 102.497C86.9631 104.012 84.8802 104.958 82.3238 105.337L20.4034 112.861C17.279 113.334 14.4623 112.601 11.9533 110.66C9.44428 108.72 8.00042 106.189 7.6217 103.065L0.0946795 41.0274C-0.284039 37.9042 0.473398 35.1123 2.36699 32.6516C4.26058 30.1909 6.76959 28.7712 9.89401 28.3927L16.4269 27.5409V38.8979L11.3142 39.6078L18.9832 101.646L60.1688 96.535ZM39.15 85.178C36.0256 85.178 33.3509 84.0659 31.1259 81.8418C28.9009 79.6177 27.7884 76.9441 27.7884 73.8209V11.3571C27.7884 8.23387 28.9009 5.56023 31.1259 3.33614C33.3509 1.11205 36.0256 0 39.15 0H101.638C104.763 0 107.438 1.11205 109.663 3.33614C111.888 5.56023 113 8.23387 113 11.3571V73.8209C113 76.9441 111.888 79.6177 109.663 81.8418C107.438 84.0659 104.763 85.178 101.638 85.178H39.15ZM39.15 73.8209H101.638V11.3571H39.15V73.8209Z' fill='%23A2A2A2'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 113px 113px;
+}
+
+.asset-ellipse-29 {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background: url("data:image/svg+xml,%3csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3ccircle cx='11.933' cy='11.933' r='10.1652' stroke='%232A1F5B' stroke-opacity='0.33' stroke-width='3.53571' stroke-linecap='round'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 24px 24px;
+}
+
+.asset-ellipse-50 {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: url("data:image/svg+xml,%3csvg width='11' height='11' viewBox='0 0 11 11' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3ccircle cx='5.5' cy='5.5' r='5.5' fill='%23D9D9D9'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 11px 11px;
+}
+
+.asset-ellipse-51 {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: url("data:image/svg+xml,%3csvg width='11' height='11' viewBox='0 0 11 11' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3cpath d='M11 5.5C11 8.53757 8.53757 11 5.5 11C2.46243 11 0 8.53757 0 5.5C0 2.46243 2.46243 0 5.5 0C8.53757 0 11 2.46243 11 5.5Z' fill='%23D9D9D9'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 11px 11px;
+}
+
+.asset-ellipse-52 {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: url("data:image/svg+xml,%3csvg width='11' height='11' viewBox='0 0 11 11' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3cpath d='M11 5.5C11 8.53757 8.53757 11 5.5 11C2.46243 11 0 8.53757 0 5.5C0 2.46243 2.46243 0 5.5 0C8.53757 0 11 2.46243 11 5.5Z' fill='%23D9D9D9'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 11px 11px;
+}
+
+.asset-ellipse-57 {
+  display: inline-block;
+  width: 31px;
+  height: 31px;
+  background: url("data:image/svg+xml,%3csvg width='31' height='31' viewBox='0 0 31 31' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3ccircle cx='15.5' cy='15.5' r='15.5' fill='%23F6F7FB'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 31px 31px;
+}
+
+.asset-ellipse-60 {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: url("data:image/svg+xml,%3csvg width='10' height='10' viewBox='0 0 10 10' fill='none' xmlns='http://www.w3.org/2000/svg'%3e %3ccircle cx='5' cy='5' r='5' fill='%23A202FF'/%3e %3c/svg%3e") center no-repeat transparent;
+  background-size: 10px 10px;
+}
+
+/* Carousel indicators */
+.carousel-dot.asset-ellipse-60 {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.carousel-dot.asset-ellipse-50,
+.carousel-dot.asset-ellipse-51,
+.carousel-dot.asset-ellipse-52 {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
